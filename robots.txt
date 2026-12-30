@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yigityuksell00-cpu.github.io/huzurhane-imsakiye-2027/sitemap.xml
